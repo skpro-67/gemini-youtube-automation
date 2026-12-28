@@ -1,142 +1,107 @@
 {
   "lessons": [
     {
-      "chapter": 21,
-      "part": "Foundations of Generative AI",
-      "title": "What Actually is Generative AI? (The World's Smartest Autocomplete)",
-      "status": "complete",
-      "youtube_id": "PjBWVTSiQoU"
-    },
-    {
-      "chapter": 22,
-      "part": "Foundations of Generative AI",
-      "title": "Anatomy of an LLM: Tokens, Context Windows, and Temperatures (How Words Become Math)",
-      "status": "complete",
-      "youtube_id": "Pbesd5lZLkc"
-    },
-    {
-      "chapter": 23,
-      "part": "Transformer Architecture Deep Dive",
-      "title": "Inside the Transformer: The Attention Mechanism (Looking at the Whole Room at Once)",
-      "status": "complete",
-      "youtube_id": "WaY7sIKJbWk"
-    },
-    {
-      "chapter": 24,
-      "part": "Transformer Architecture Deep Dive",
-      "title": "Encoders vs. Decoders: Two Different Ways to Think (The Reader and the Writer)",
-      "status": "complete",
-      "youtube_id": "tICv3P8q86s"
-    },
-    {
-      "chapter": 25,
-      "part": "Embeddings & Vector Databases",
-      "title": "Vector Databases Explained: Filing Cabinets for Concepts (Organizing Chaos by Vibe)",
-      "status": "complete",
-      "youtube_id": "wG161lcy9dI"
-    },
-    {
-      "chapter": 26,
-      "part": "Embeddings & Vector Databases",
-      "title": "Semantic Search vs. Keyword Search: Meaning Beats Spelling (Finding the Idea, Not Just the Word)",
+      "chapter": 1,
+      "part": "Foundations of Personal Finance",
+      "title": "The 50/30/20 Budget Rule Explained: How to Divide Every Paycheck (Without Feeling Broke)",
       "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": 27,
-      "part": "Agentic AI & Tool Use",
-      "title": "What is an AI Agent? (Moving from Chatbot to Digital Employee)",
+      "chapter": 2,
+      "part": "Foundations of Personal Finance",
+      "title": "Assets vs. Liabilities: The Simple Money Rule That Separates Wealthy People From High Earners",
       "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": 28,
-      "part": "Agentic AI & Tool Use",
-      "title": "Giving AI Hands and Eyes: Tool Use and API Integration (Equipping Your Worker with Swiss Army Knives)",
+      "chapter": 3,
+      "part": "Foundations of Personal Finance",
+      "title": "Emergency Fund Math: How Much Cash You Actually Need (And Where to Keep It)",
       "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": 29,
-      "part": "Advanced Frameworks & Orchestration",
-      "title": "Mastering LangGraph: State Machines for AI (Writing a Script for Your Autonomous Actor)",
+      "chapter": 4,
+      "part": "Foundations of Personal Finance",
+      "title": "Inflation Explained: Why Keeping Cash Under Your Mattress Silently Loses Value",
       "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": 30,
-      "part": "Advanced Frameworks & Orchestration",
-      "title": "Multi-Agent Systems: Organizing a Digital Office (Building a Startup Run Entirely by AI)",
+      "chapter": 5,
+      "part": "Mastering Debt & Credit",
+      "title": "Debt Snowball vs. Debt Avalanche: Which Payoff Strategy Saves More Money?",
       "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": 31,
-      "part": "Advanced Frameworks & Orchestration",
-      "title": "The ReAct Framework: Reason, Act, and Observe (Teaching Your AI to Think Out Loud)",
+      "chapter": 6,
+      "part": "Mastering Debt & Credit",
+      "title": "Good Debt vs. Bad Debt: How Interest Rates Either Build Wealth or Drain Your Future",
       "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": 32,
-      "part": "Reinforcement Learning & Alignment",
-      "title": "Reinforcement Learning from Human Feedback (RLHF): Training AI with a Thumbs Up/Thumbs Down",
+      "chapter": 7,
+      "part": "Mastering Debt & Credit",
+      "title": "Credit Utilization Ratio: The Hidden 30% Formula Behind Your Credit Score",
       "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": 33,
-      "part": "Reinforcement Learning & Alignment",
-      "title": "Direct Preference Optimization (DPO): Skipping the Critic (A Shortcut to Teaching Good Behavior)",
+      "chapter": 8,
+      "part": "The Math of Compounding",
+      "title": "Compound Interest vs. Simple Interest: Why Starting 5 Years Early Beats Investing Twice as Much",
       "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": 34,
-      "part": "AI Architecture & Engineering Patterns",
-      "title": "Designing Production AI Pipelines: Caching, Fallbacks, and Routing (Building a Bulletproof AI Backend)",
+      "chapter": 9,
+      "part": "The Math of Compounding",
+      "title": "The Rule of 72: How to Calculate How Fast Your Money Doubles in Your Head",
       "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": 35,
-      "part": "AI Architecture & Engineering Patterns",
-      "title": "Handling Hallucinations: Grounding and Verification Patterns (Fact-Checking Your Overconfident Intern)",
+      "chapter": 10,
+      "part": "The Math of Compounding",
+      "title": "Opportunity Cost: The Invisible Price Tag Behind Every Dollar You Spend",
       "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": 36,
-      "part": "Cutting-Edge Paradigms",
-      "title": "Mixture of Experts (MoE): Assembling an Advisory Board of Specialists (Consulting the Right Expert)",
+      "chapter": 11,
+      "part": "Index Investing & Portfolio Basics",
+      "title": "What Is an Index Fund? (Owning the Entire Market Instead of Guessing Winners)",
       "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": 37,
-      "part": "Cutting-Edge Paradigms",
-      "title": "Vision-Language Models (VLMs): Giving AI Eyes to Read Codebases and UI (Show and Tell for Developers)",
+      "chapter": 12,
+      "part": "Index Investing & Portfolio Basics",
+      "title": "Expense Ratios Explained: How a Tiny 1% Fee Can Eat Up 25% of Your Future Returns",
       "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": 38,
-      "part": "Enterprise AI & Scaling",
-      "title": "Scaling AI for Millions of Users: Rate Limiting, Load Balancing, and Queues (Managing Rush Hour at the AI Drive-Thru)",
+      "chapter": 13,
+      "part": "Index Investing & Portfolio Basics",
+      "title": "Dollar-Cost Averaging: How Automated Investing Removes Emotion From Market Swings",
       "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": 39,
-      "part": "Enterprise AI & Scaling",
-      "title": "Data Privacy and Compliance in AI: Scrubbing PII and Staying Out of Court (The Digital Blindfold)",
+      "chapter": 14,
+      "part": "Financial Independence & Wealth Strategy",
+      "title": "The 4% Safe Withdrawal Rule: How Much Money You Actually Need to Retire Early",
       "status": "pending",
       "youtube_id": null
     },
     {
-      "chapter": 40,
-      "part": "Mastery Capstone",
-      "title": "The Ultimate Architect Capstone: Building a Self-Healing Enterprise AI Swarm (The Masterclass Graduation)",
+      "chapter": 15,
+      "part": "Financial Independence & Wealth Strategy",
+      "title": "Lifestyle Creep: Why Getting a Raise Rarely Makes People Feel Richer (And How to Beat It)",
       "status": "pending",
       "youtube_id": null
     }
