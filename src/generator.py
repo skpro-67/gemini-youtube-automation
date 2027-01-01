@@ -41,7 +41,6 @@ def get_pexels_image(query, video_type):
         return None
 
     orientation = 'horizontal' if video_type == 'long' else 'vertical'
-    # Keep search query clean (first 4 words) so Pixabay always finds matches
     clean_query = " ".join(query.replace(":", "").replace("(", "").replace(")", "").split()[:4])
 
     try:
@@ -57,7 +56,6 @@ def get_pexels_image(query, video_type):
         response.raise_for_status()
         data = response.json()
         if not data.get('hits'):
-            # Fallback to generic finance keyword if specific title returns 0 results
             params["q"] = "finance money investment"
             response = requests.get("https://pixabay.com", params=params, timeout=15)
             data = response.json()
@@ -219,9 +217,10 @@ def generate_visuals(output_dir, video_type, slide_content=None, thumbnail_title
             if bbox[2] - bbox[0] < width * 0.9:
                 current_line = test_line
             else:
-title_lines.append(current_line)
-current_line = word
-title_lines.append(current_line)
+                title_lines.append(current_line)
+                current_line = word
+        title_lines.append(current_line)
+
 line_height = title_font.getbbox("A")[3] + 10
 total_title_height = len(title_lines) * line_height
 y_text = (header_height - total_title_height) / 2
